@@ -2,6 +2,8 @@
 
 This bill of materials lists each item using its **CAD Tree Reference** and **Standard Designation** exactly as supplied in the cleaned BOM. The CAD reference is the label used in the project CAD tree; the designation is the component or procurement name to use when identifying the part. Quantities are the total required for one machine.
 
+> **Build & Revision Status:** Iterative modifications are currently being made in parallel with the physical prototype assembly. The overall machine structure, extrusions, linear motion, and electronics architecture remain unchanged. However, certain custom 3D-printed parts (`CELEAUTECH`) and the exact quantities of some fasteners/hardware items (Sections 1 and 2) are impacted. The master CAD assembly and this BOM will be updated shortly once all functional parts are validated on the machine.
+
 > **Important Note — Licensing and fabrication:** All items marked `ORIGINAL_FILE_LICENSE` are standard off-the-shelf components that can be sourced online and remain subject to the licenses of their original files. Only items marked `CELEAUTECH` are custom parts to be fabricated by the builder from the project files. Do not treat the CELEAUTECH parts as purchased COTS components.
 
 ### Custom-part materials
@@ -17,6 +19,8 @@ There is intentionally **no spool holder in this BOM**. The printer is designed 
 ---
 
 ## 1. Fasteners — Screws
+
+*Note: Exact screw quantities are subject to minor adjustments following ongoing physical prototype assembly.*
 
 | INDEX | CAD_REFERENCE | DESIGNATION | Qty | Specifications / notes |
 | ---: | --- | --- | :---: | --- |
@@ -43,6 +47,8 @@ There is intentionally **no spool holder in this BOM**. The printer is designed 
 ---
 
 ## 2. Fasteners — Nuts, Spacers and Washers
+
+*Note: Exact nut, spacer, and washer quantities are subject to minor adjustments following ongoing physical prototype assembly.*
 
 | INDEX | CAD_REFERENCE | DESIGNATION | Qty | Specifications / notes |
 | ---: | --- | --- | :---: | --- |
@@ -145,12 +151,13 @@ There is intentionally **no spool holder in this BOM**. The printer is designed 
 | 74 | `DISSIPADOR (VALOR PREDETERMINADO)` | **HEATSINK** | 1 | Standard off-the-shelf component. |
 | 75 | `HOTEND` | **HOTEND** | 1 | Standard off-the-shelf component. |
 | 76 | `BICO 0.4MM (VALOR PREDETERMINADO)` | **NOZZLE_0_4MM** | 1 | Standard off-the-shelf component. |
-| 76b | `NOT_MODELED_IN_CAD` | **HEATER_CARTRIDGE_24V_70W** | 1 |  Standard off-the-shelf component. |
+| 76b | `NOT_MODELED_IN_CAD` | **HEATER_CARTRIDGE_24V_70W** | 1 | Standard off-the-shelf component. |
+
 ---
 
 ## 9. Custom Fabricated Parts — Belt Bed System
 
-CELEAUTECH custom parts: fabricate from the project files; print in ASA unless the specific material exception below applies.
+CELEAUTECH custom parts: fabricate from the project files; print in ASA unless the specific material exception below applies. *Note: Certain printed parts in this section are undergoing refinement during physical assembly and will be updated shortly in the master CAD.*
 
 | INDEX | CAD_REFERENCE | DESIGNATION | Qty | Specifications / notes |
 | ---: | --- | --- | :---: | --- |
@@ -170,7 +177,7 @@ CELEAUTECH custom parts: fabricate from the project files; print in ASA unless t
 
 ## 10. Custom Fabricated Parts — Z Axis and Frame
 
-CELEAUTECH custom parts: fabricate from the project files; print in ASA unless the specific material exception below applies.
+CELEAUTECH custom parts: fabricate from the project files; print in ASA unless the specific material exception below applies. *Note: Certain printed parts in this section are undergoing refinement during physical assembly and will be updated shortly in the master CAD.*
 
 | INDEX | CAD_REFERENCE | DESIGNATION | Qty | Specifications / notes |
 | ---: | --- | --- | :---: | --- |
@@ -189,7 +196,7 @@ CELEAUTECH custom parts: fabricate from the project files; print in ASA unless t
 
 ## 11. Custom Fabricated Parts — XY Floating Frame
 
-CELEAUTECH custom parts: fabricate from the project files; print in ASA unless the specific material exception below applies.
+CELEAUTECH custom parts: fabricate from the project files; print in ASA unless the specific material exception below applies. *Note: Certain printed parts in this section are undergoing refinement during physical assembly and will be updated shortly in the master CAD.*
 
 | INDEX | CAD_REFERENCE | DESIGNATION | Qty | Specifications / notes |
 | ---: | --- | --- | :---: | --- |
@@ -200,30 +207,3 @@ CELEAUTECH custom parts: fabricate from the project files; print in ASA unless t
 | 102 | `X_PULLEYS_SUPPORT` | **X_PULLEYS_SUPPORT** | 2 | Custom CELEAUTECH 3D-printed part; print in ASA for thermal and mechanical resistance. |
 | 103 | `X_ENDSTOP_SUPPORT` | **X_ENDSTOP_SUPPORT** | 1 | Custom CELEAUTECH 3D-printed part; print in ASA for thermal and mechanical resistance. |
 | 104 | `X_FLAG` | **X_FLAG** | 1 | Custom CELEAUTECH 3D-printed part; print in ASA for thermal and mechanical resistance. |
-| 105 | `Y_FLAG` | **Y_FLAG** | 1 | Custom CELEAUTECH 3D-printed part; print in ASA for thermal and mechanical resistance. |
-
----
-
-## 12. Custom Fabricated Parts — Print Head
-
-CELEAUTECH custom parts: fabricate from the project files; print in ASA.
-
-| INDEX | CAD_REFERENCE | DESIGNATION | Qty | Specifications / notes |
-| ---: | --- | --- | :---: | --- |
-| 106 | `BLTOUCH_SUPPORT` | **BLTOUCH_SUPPORT** | 1 | Custom CELEAUTECH 3D-printed part; print in ASA for thermal and mechanical resistance. |
-| 107 | `HEAD_PLATE` | **HEAD_PLATE** | 1 | Custom CELEAUTECH 3D-printed part; print in ASA for thermal and mechanical resistance. |
-| 108 | `NOZZLE_FAN_SUPPORT` | **NOZZLE_FAN_SUPPORT** | 1 | Custom CELEAUTECH 3D-printed part; print in ASA for thermal and mechanical resistance. |
-
----
-
-## 13. Pending Sourcing & Cut-to-Length Items
-
->**Notice — Belts, Conveyor Loop & PTFE Tubing:**  
-> You will notice that specific drive belts, the bed conveyor belt loop, and PTFE guide tubes are **intentionally not itemized** in the current BOM tables above.  
-> 
-> - **Motion Belts (GT2 10 mm):** Exact cut lengths for the CoreXY gantry and the conveyor drive loop will be physically measured and specified once the prototype frame is fully squared and tensioners are assembled.
-> - **PTFE Reverse Bowden Tubing (OD 4 mm / ID 2 mm):**
->   - **Internal segment:** The fixed link between the Smart Filament Sensor (BTT SFS V2.0) and the toolhead extruder inlet requires dynamic routing validation along the flying Z-gantry travel to determine optimal strain relief and length.
->   - **External feed segment:** The tube leading into the SFS inlet is dependent on the end-user's physical workshop layout and the placement of their active filament dryer (e.g., *Creality Multi-kilo Dryer*).
->
-> Exact procurement lengths, recommended conveyor belt materials (e.g., seamless composite/silicone/Kapton bands), and cut guidelines will be appended here during the physical build log update.
