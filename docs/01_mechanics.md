@@ -2,6 +2,8 @@
 
 > **Target audience:** Experienced makers and engineers. This guide outlines the assembly sequence and key mechanical checkpoints. For exact clearances, fastener lengths, and component orientations, refer directly to the master CAD assembly in [`../CAD/STEP/celeauprinter_10.stp`](../CAD/STEP/celeauprinter_10.stp).
 
+> **Prototype & CAD Status:** Iterative modifications are currently being made in parallel with the physical prototype assembly. The overall machine structure, kinematics, and main chassis architecture remain unchanged; only certain 3D-printed parts (`CELEAUTECH`) and the exact quantities of some fasteners/hardware items are impacted. The master CAD assembly ([`celeauprinter_10.stp`](../CAD/STEP/celeauprinter_10.stp)) will be updated shortly with the finalized functional parts once validated on the physical machine.
+
 ---
 
 ## Key Mechanical Architecture
@@ -25,7 +27,7 @@ Assemble the moving CoreXY frame as a standalone sub-assembly before integrating
 
 - Square the 2020 extrusion frame on a flat reference surface before tightening corner brackets.
 - Mount the `MGN12H` linear rails and verify smooth carriage travel without binding.
-- Install the X/Y stepper mounts, idler pulleys, and `LM16UU` linear bearings according to [`celeauprinter_10.stp`](../CAD/STEP/celeauprinter_10.stp).
+- Install the X/Y stepper mounts, idler pulleys, and `LM16UU` linear bearings according to [`celeauprinter_10.stp`](../CAD/STEP/celeauprinter_10.stp) *(note: some printed mounts and fastener counts are undergoing minor revisions during the physical build)*.
 - Use medium-strength threadlocker on all motion-critical fasteners.
 
 ---
