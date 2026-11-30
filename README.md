@@ -12,6 +12,8 @@
 
 > **Who is this for?** This project is aimed at **experienced makers and engineers**. This README documents key architectural choices, manufacturing constraints, and design points, but assumes **mechanical common sense and hands-on DIY experience**. It is not a beginner step-by-step kit tutorial. For exact component positioning and clearances, refer directly to the master assembly STEP file in [`CAD/STEP/celeauprinter_10.stp`](CAD/STEP/celeauprinter_10.stp).
 
+> **Prototype & CAD Status:** Iterative modifications are currently being made in parallel with the physical prototype assembly. The overall machine structure, kinematics, and core architecture remain unchanged; only certain 3D-printed parts (`CELEAUTECH`) and the exact quantities of some hardware/fastener items are impacted. The master CAD assembly and BOM will be updated shortly once the functional parts are validated on the physical machine.
+
 ---
 
 ## Table of Contents
@@ -91,6 +93,8 @@ The complete procurement list is available in **[`BOM.md`](BOM.md)**. It covers:
 
 > **Note on custom parts**: Items labeled `CELEAUTECH` in the BOM are custom-designed parts to be fabricated by the builder. Items marked `ORIGINAL_FILE_LICENSE` are standard COTS components.
 
+> **Ongoing prototype adjustments**: Because minor mechanical adjustments are being carried out in parallel with the physical build, the exact quantities of some fasteners/hardware and specific 3D-printed parts are subject to minor updates. The global structure and primary COTS components remain unchanged.
+
 > **Pending cut-to-length items**: Drive belts, the conveyor belt loop, and exact PTFE tube lengths are temporarily excluded from the BOM tables. These dimensions will be finalized and updated on the machine directly during prototype assembly.
 
 ---
@@ -123,7 +127,7 @@ The structural printed parts are designed for high mechanical and thermal rigidi
 
 The CAD data is organized in the [`CAD/`](CAD/) directory:
 
-- **`CAD/STEP/`**: Contains the master 3D assembly (`celeauprinter_10.stp`). Import this file into any CAD software (SolidWorks, Fusion 360, FreeCAD) to inspect fits, clearances, and fasteners.
+- **`CAD/STEP/`**: Contains the master 3D assembly (`celeauprinter_10.stp`). Import this file into any CAD software (SolidWorks, Fusion 360, FreeCAD) to inspect fits, clearances, and fasteners. Note that this assembly will be updated shortly with the finalized functional 3D-printed parts resulting from the ongoing physical build.
 
 > **Fabrication files availability**: Individual `.3mf` print files and `.dxf` cutting profiles are temporarily withheld from this repository. To guarantee that community members only fabricate reliable parts, manufacturing files will be committed as soon as each part is validated on the physical prototype.
 
@@ -199,6 +203,7 @@ Key capabilities:
 
 ## Coming Soon
 
+- [ ] Master CAD update (`celeauprinter_10.stp`) with validated functional 3D-printed parts and finalized fastener quantities in `BOM.md`.
 - [ ] Complete fabrication release: verified `.3mf` files for all printed brackets and `.dxf` panels for laser cutting.
 - [ ] End-to-end assembly documentation across all four manuals in [`docs/`](docs/).
 - [ ] Validated belt lengths and cut-to-size specifications in `BOM.md`.
